@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# NRL Fantasy 3704 extractor — local data & fixtures
+.env.*
+!.env.example
+*.local.json
+data/raw/
+data/exports/
